@@ -1,7 +1,7 @@
 # SOLID Principles (SRP, OCP, LSP) Handson Practice
 
 **Nama:** Helfan Novilando Hutagaol
-**NIM:** 2481017
+**NIM:** 2481044
 **Kelas:** Teknik Informatika
 **Mata Kuliah:** Pemrograman Berorientasi Objek
 
